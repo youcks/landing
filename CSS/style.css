@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  background-color: #111d2e; 
+  color: #f1faee;
+}
+
+a {
+  text-decoration: none;
+}
+
+.section-title {
+  color: #a8dadc;
+  font-size: 32px;
+  border-left: 5px solid #e63946;
+  padding-left: 15px;
+  margin-top: 50px;
+}
+
+.sidebar {
+  position: fixed;
+  width: 220px;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background-color: #1d3557; 
+  padding: 40px 10px;
+  color: white;
+  z-index: 100;
+  box-shadow: 4px 0 15px rgba(0,0,0,0.2);
+}
+
+.sidebar-brand {
+  font-size: 28px;
+  font-weight: 700;
+  color: #a8dadc;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+}
+
+.sidebar ul {
+  padding: 0;
+  list-style: none;
+}
+
+.sidebar li {
+  margin: 25px 0;
+}
+
+.sidebar a {
+  color: white;
+  font-weight: 300;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.sidebar a:hover {
+  color: #a8dadc;
+}
+
+.page-content {
+  margin-left: 240px; 
+}
